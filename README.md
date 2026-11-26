@@ -1,4 +1,4 @@
-# Geometry Calculator App
+# Geometry Calculator App 
 
 A simple and interactive Geometry Calculator built with HTML, CSS, and vanilla JavaScript. Calculate the area of different geometric shapes by entering their dimensions and clicking the Calculate button.
 
