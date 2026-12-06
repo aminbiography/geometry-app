@@ -1,3 +1,8 @@
+<h1 align="center">aminbiograph | Repository No. 12</h1>
+<p align="center">Reference-Based Development</p>
+
+---
+
 # Geometry Calculator App    
 
 A simple and interactive Geometry Calculator built with HTML, CSS, and vanilla JavaScript. Calculate the area of different geometric shapes by entering their dimensions and clicking the Calculate button.
