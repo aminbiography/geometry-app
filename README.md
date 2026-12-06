@@ -141,7 +141,13 @@ This repository is maintained as a practical learning project for front-end web 
 
 ---
 
+## Author
+
 **Mohammad Aminul Islam**
+
+GitHub: [aminbiography](https://github.com/aminbiography/)
+
+---
 
 ## Tags
 
